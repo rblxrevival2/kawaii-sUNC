@@ -1100,9 +1100,6 @@ return function(_)
 			)
 		end)
 		checkpointLogger(environment.pcall(indexNilGlobal))
-		if environment.getgenv()["000PPP000"] then
-			return warningLogger("NO NO")
-		end
 		environment.getgenv()["000PPP000"] = true
 		checkpointAndYield(".")
 
